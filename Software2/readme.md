@@ -21,11 +21,7 @@ Add notes about any problems or extra features here.
 
 _This list is updated automatically by the Metropolia ICT extension._
 
-### HTML and CSS: company website (2 / 7 points)
-
-- 1. Company website: ◐ partially completed, 2/4 test points (`html-css/index.html`)
-
-### JS modules 1 and 2: Interactive programs and control structures (27 / 30 points)
+### JS modules 1 and 2: Interactive programs and control structures (27.5 / 30 points)
 
 - 1. Print to the console: ✔ completed, 1/1 test points (`js-1-2/assignment-1/assignment-1.js`)
 - 2. Greeting: ✔ completed, 2/2 test points (`js-1-2/assignment-2/assignment-2.js`)
@@ -37,6 +33,7 @@ _This list is updated automatically by the Metropolia ICT extension._
 - 8. Leap years in a list: ✔ completed, 3/3 test points (`js-1-2/assignment-8/assignment-8.js`)
 - 9. Prime number: ✔ completed, 2/2 test points (`js-1-2/assignment-9/assignment-9.js`)
 - 10. Dice probability by simulation: ✔ completed, 5/5 test points (`js-1-2/assignment-10/assignment-10.js`)
+- 11. Publish, push and submit your links: ◐ partially completed, 0.5/3 test points
 
 ### JS module 3: Arrays and functions (27 / 30 points)
 
@@ -51,13 +48,19 @@ _This list is updated automatically by the Metropolia ICT extension._
 - 9. Even numbers into a new array: ✔ completed, 3/3 test points (`js-3/assignment-9/assignment-9.js`)
 - 10. Voting: ✔ completed, 8/8 test points (`js-3/assignment-10/assignment-10.js`)
 
-### JS module 4: DOM and events (13 / 35 points)
+### JS module 4: DOM and events (32 / 35 points)
 
 - 1. Add a list with innerHTML: ✔ completed, 2/2 test points (`js-4/t1/1.js`)
 - 2. Add a list with createElement(): ✔ completed, 2/2 test points (`js-4/t2/2.js`)
 - 3. A list from an array: ✔ completed, 2/2 test points (`js-4/t3/3.js`)
 - 4. Options from an array of objects: ✔ completed, 2/2 test points (`js-4/t4/4.js`)
 - 5. Picture cards: ✔ completed, 5/5 test points (`js-4/t5/5.js`)
+- 6. Button click: ✔ completed, 1/1 test points (`js-4/t6/6.js`)
+- 7. Hover effect: ✔ completed, 2/2 test points (`js-4/t7/7.js`)
+- 8. Calculator: ✔ completed, 4/4 test points (`js-4/t8/8.js`)
+- 9. Calculator with one field: ✔ completed, 4/4 test points (`js-4/t9/9.js`)
+- 10. Read a form: ✔ completed, 2/2 test points (`js-4/t10/10.js`)
+- 11. Picture cards with a modal: ✔ completed, 6/6 test points (`js-4/t11/11.js`)
 
 ### JS module 5: AJAX (20 / 23 points)
 
